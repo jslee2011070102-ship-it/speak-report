@@ -1,0 +1,22 @@
+{
+  "name": "SpeakReport - 음성 회의록",
+  "short_name": "SpeakReport",
+  "description": "음성 녹음 파일로 AI 회의록을 자동 생성",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2563eb",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
